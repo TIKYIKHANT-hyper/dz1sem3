@@ -234,7 +234,7 @@ void modify(Container& c, int variant) {
             break;
         }
         default:
-            std::cerr << "Invalid variant number (must be 1..16).\n";
+            std::cerr << "Invalid variant number (must be 1..16).\n";//like what kind of variant is this
             break;
     }
 }
@@ -285,7 +285,7 @@ void runContainerDemo(const std::string& filename, const std::string& typeName) 
 int main() {
     const std::string filename = "data.txt";
     int choice = -1;
-
+//I guess bro
     while (choice != 0) {
         std::cout << "\nSequence Containers\n"
                   << "1. createData (1.1: file streams)\n"
